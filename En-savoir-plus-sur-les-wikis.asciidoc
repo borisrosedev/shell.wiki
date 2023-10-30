@@ -1,0 +1,21 @@
+== Ecrire du contenu
+
+Avec les wikis, vous pouvez écrire du contenu comme vous pouvez le faire partout ailleurs sur GitHub. 
+
+Vous pouvez utiliser Markdown pour ajouter des expressions mathématiques rendues, des diagrammes, des mappages et des modèles 3D à votre wiki. 
+
+== Dépôt public 
+
+Si vous créez un wiki dans un dépôt public, le wiki est accessible au public. 
+
+== Dépôt privé
+
+Si vous créez un wiki dans un dépôt privé, seules les personnes ayant accès au dépôt peuvent consulter le wiki. 
+
+== Accès en écriture
+
+Vous pouvez modifier des wikis directement sur GitHub, ou vous pouvez modifier des fichiers wiki localement. Par défaut, seules les personnes disposant d’un accès en écriture à votre dépôt peuvent apporter des changements aux wikis. 
+
+== Contribution
+
+Toutefois, vous pouvez autoriser tout le monde sur GitHub.com à contribuer à un wiki dans un dépôt public. 
