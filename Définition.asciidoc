@@ -1,0 +1,12 @@
+== Où est-ce que c'est ?
+
+Chaque dépôt sur GitHub.com comporte une section d’hébergement de la documentation, appelée wiki. 
+
+== Utilité 
+
+Vous pouvez utiliser le wiki de votre dépôt afin de partager du contenu détaillé sur votre projet, par exemple pour décrire son utilisation, sa conception ou ses principes de base. 
+
+== Différence avec un fichier README 
+
+Un fichier README décrit rapidement votre projet, alors qu’un wiki vous permet de fournir de la documentation supplémentaire. 
+
